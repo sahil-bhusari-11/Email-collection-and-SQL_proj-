@@ -1,0 +1,72 @@
+body {
+  text-align: center;
+  text-shadow: 0 .05rem .1rem rgba(0,0,0,.5);
+  font-family: 'Roboto', sans-serif;
+  color: rgb(66,69,86);
+  height: 100vh;
+  margin: 0;
+  background-image: url('http://i.imgur.com/BJP2Q1j.jpg');
+  background-size: cover;
+  background-position: center;
+  font-weight: 100;
+}
+
+.flex-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  height: 100%;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(200px, 15vw, 600px);
+  line-height: 1;
+  font-weight: 150;
+   transform: scaleX(1.2);
+  font-stretch: condensed;
+}
+
+p {
+  margin: 10px 0;
+  font-weight: 300;
+  font-size: clamp(18px, 3vw, 35px);
+}
+
+.form {
+  line-height: 1.5;
+  border: none;
+  border-bottom: 3px solid #ebebeb;
+  margin-top: 40px;
+  width: min(90%, 600px);
+  font-size: clamp(18px, 2.5vw, 28px);
+  color: white;
+  padding: 10px;
+  background: transparent;
+}
+
+button {
+  margin-top: 10px;
+  line-height: 1.5;
+  border: 3px solid white;
+  font-size: clamp(16px, 2vw, 22px);
+  color: rgb(66,69,86);
+  padding: 8px 25px;
+  background: rgba(255,255,255,1.0);
+  border-radius: 5px;
+  opacity: 0.8;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 1;
+}
+
+::-webkit-input-placeholder {
+  color: rgb(66,69,86);
+}
+
+input[type=text]:focus {
+  outline: none;
+}

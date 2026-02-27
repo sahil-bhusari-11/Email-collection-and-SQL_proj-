@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" preserveAspectRatio="xMidYMax meet">
+  <defs>
+    <linearGradient id="g1" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="#e6f0ff"/>
+      <stop offset="100%" stop-color="#cfe6ff"/>
+    </linearGradient>
+    <linearGradient id="g2" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="#7aa7ff"/>
+      <stop offset="100%" stop-color="#3b6ed6"/>
+    </linearGradient>
+  </defs>
+
+  <!-- distant mountain shapes -->
+  <path d="M0 300 L160 120 L320 300 Z" fill="url(#g2)" opacity="0.45"/>
+  <path d="M220 300 L360 80 L560 300 Z" fill="url(#g2)" opacity="0.55"/>
+
+  <!-- main mountain -->
+  <path d="M120 300 L320 40 L520 300 Z" fill="#fff"/>
+  <path d="M120 300 L320 40 L520 300 Z" fill="url(#g1)" opacity="0.95" transform="translate(0,4) scale(1,0.98)"/>
+
+  <!-- snow cap -->
+  <path d="M320 40 L285 95 L320 85 L355 95 Z" fill="#ffffff" opacity="0.95"/>
+
+  <!-- subtle shadow -->
+  <path d="M120 300 L320 140 L520 300 Z" fill="#000" opacity="0.06"/>
+
+</svg>
