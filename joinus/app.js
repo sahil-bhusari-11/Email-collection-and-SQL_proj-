@@ -12,7 +12,7 @@ app.set('view engine', 'ejs');
 var connection = mysql.createConnection({
     host: 'localhost',
     user: 'root',
-    password: '82S37a85h*',
+    password: 'Your_password_here',
     database: 'join_us'
 });
 
